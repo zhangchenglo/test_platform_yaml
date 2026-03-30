@@ -1,0 +1,59 @@
+# 测试用例示例 - 带变量传递
+# 保存变量: 请求响应中的数据保存到全局变量
+# 使用变量: 在后续请求中引用保存的变量
+
+-
+  name: 用户登录接口
+  description: 登录并保存 token 和 cookie
+  request:
+    method: POST
+    url: https://httpbin.org/post
+    headers:
+      Content-Type: application/json
+    json:
+      username: testuser
+      password: password123
+  # 保存响应数据到全局变量
+  save:
+    - key: auth_token
+      from: json
+      path: "$.json.username"
+    - key: session_cookie
+      from: cookies
+      path: "session"
+  assert:
+    - type: status_code
+      expected: 200
+      actual: "${status_code}"
+
+-
+  name: 获取用户信息
+  description: 使用登录获取的 token
+  request:
+    method: GET
+    url: https://httpbin.org/headers
+    # 使用保存的变量作为请求头
+    headers:
+      Authorization: "Bearer ${auth_token}"
+      X-Session: "${session_cookie}"
+  assert:
+    - type: status_code
+      expected: 200
+      actual: "${status_code}"
+
+-
+  name: 获取用户详情
+  description: 使用保存的 token 获取详情
+  request:
+    method: GET
+    url: https://httpbin.org/get
+    headers:
+      Content-Type: application/json
+  assert:
+    - type: status_code
+      expected: 200
+      actual: "${status_code}"
+    - type: jsonpath
+      expected: "httpbin"
+      actual: "$.url"
+      message: "url 应该包含 httpbin"

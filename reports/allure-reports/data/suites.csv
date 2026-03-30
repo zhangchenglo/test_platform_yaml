@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"API 测试用例","570","test_api[\u83b7\u53d6\u7528\u6237\u4fe1\u606f]","","Mon Mar 30 17:38:57 CST 2026","passed","Mon Mar 30 17:38:57 CST 2026","","test_api","",""
+"API 测试用例","509","test_api[\u7528\u6237\u767b\u5f55\u63a5\u53e3]","","Mon Mar 30 17:38:56 CST 2026","passed","Mon Mar 30 17:38:57 CST 2026","","test_api","",""
+"API 测试用例","3588","test_api[\u83b7\u53d6\u7528\u6237\u8be6\u60c5]","","Mon Mar 30 17:38:57 CST 2026","passed","Mon Mar 30 17:39:01 CST 2026","","test_api","",""
+"API 测试用例","403","test_api[\u6d4b\u8bd5\u767b\u5f55\u63a5\u53e3-\u5931\u8d25\u60c5\u51b5]","","Mon Mar 30 17:38:56 CST 2026","passed","Mon Mar 30 17:38:56 CST 2026","","test_api","",""
+"API 测试用例","2694","test_api[\u6d4b\u8bd5POST\u521b\u5efa\u7528\u6237\u63a5\u53e3]","","Mon Mar 30 17:38:53 CST 2026","passed","Mon Mar 30 17:38:56 CST 2026","","test_api","",""
+"API 测试用例","2845","test_api[\u6d4b\u8bd5\u83b7\u53d6\u7528\u6237\u4fe1\u606f\u63a5\u53e3]","","Mon Mar 30 17:38:50 CST 2026","passed","Mon Mar 30 17:38:53 CST 2026","","test_api","",""
